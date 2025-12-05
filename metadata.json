@@ -1,0 +1,5 @@
+{
+  "name": "ConsensusSim",
+  "description": "An interactive, educational simulator for Proof of Work and Proof of Stake consensus mechanisms, demonstrating difficulty adjustment, weighted selection, and fork resolution.",
+  "requestFramePermissions": []
+}
